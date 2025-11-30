@@ -1,4 +1,4 @@
----
+---servicios restringidos( sin accesos a decidificacion no valida) mal uso de el sistema
 keywords: Investing,Laws and Regulations,Sec and Regulatory Bodies,SEC
 title: Comisión Federal de Comunicaciones (FCC)
 description: La Comisión Federal de Comunicaciones (FCC) es una agencia gubernamental independiente que regula todas las comunicaciones interestatales e internacionales de EE. UU.
