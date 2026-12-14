@@ -56,6 +56,6 @@ Notwithstanding, it's important to note that Bitcoin has substantially affected 
 ### What Are Satoshi Coins?
 Satoshi is the lower denomination for Bitcoin, like pennies for dollars. Nonetheless, there are 100 million Satoshi per Bitcoin.
 ### What Are Bitcoin 4 Year Cycles?
-Bitcoin is structured to divide the block reward each 210,000 blocks. This requires about four years. The next halving is expected sometime in mid 2024.
+Bitcoin is structured to divide the block reward each 210,000 blocks. This requires about four years. The most recent halving occurred on April 20, 2024, at block 840,000, which reduced the block reward from 6.25 to 3.125 BTC. The next halving is expected around block 1,050,000 (roughly April 2028), when the reward is estimated to fall to 1.5625 BTC; halving dates are estimates projected from block times, not exact dates.
 ### What Is HODL in Bitcoin?
 HODL is the purposeful incorrect spelling of "hold." It became famous in the community subsequent to being incorrectly spelled in a forum, and it has advanced into mainstream use. It presently alludes to a purchase and-hold strategy in cryptocurrency investing, called hodling (holding).
